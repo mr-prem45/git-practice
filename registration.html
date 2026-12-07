@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="User registration form">
+
+    <title>Registration Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Registration Form</h1>
+    </header>
+
+    <main>
+
+        <form action="/register" method="POST">
+
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    pattern="[A-Za-z]"
+                    minlength="3"
+                    maxlength="50"
+                    required
+                >
+
+                <br><br>
+
+                <label for="age">Age:</label>
+                <input
+                    type="number"
+                    id="age"
+                    name="age"
+                    min="12"
+                    max="100"
+                    placeholder="Enter your age"
+                    required
+                >
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <br><br>
+
+                <label for="contact">Phone Number:</label>
+                <input
+                    type="tel"
+                    id="contact"
+                    name="contact"
+                    placeholder="+91 9876543210"
+                    autocomplete="tel"
+                    pattern="[6-9][0-9]{9}"
+                    required
+                >
+
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input
+                    type="date"
+                    id="dob"
+                    name="dob"
+                    required
+                >
+
+            </fieldset>
+
+            <br>
+
+            <!-- Skills -->
+            <fieldset>
+                <legend>Select Your Skills</legend>
+
+                <input type="checkbox" id="html" name="skills[]" value="HTML">
+                <label for="html">HTML</label>
+
+                <br>
+
+                <input type="checkbox" id="css" name="skills[]" value="CSS">
+                <label for="css">CSS</label>
+
+                <br>
+
+                <input type="checkbox" id="javascript" name="skills[]" value="JavaScript">
+                <label for="javascript">JavaScript</label>
+
+                <br>
+
+                <input type="checkbox" id="python" name="skills[]" value="Python">
+                <label for="python">Python</label>
+
+            </fieldset>
+
+            <br>
+
+            <!-- City -->
+            <fieldset>
+                <legend>Location</legend>
+
+                <label for="city">Select Your City:</label>
+
+                <select name="city" id="city" required>
+                    <option value="" disabled selected>Select a city</option>
+                    <option value="valsad">Valsad</option>
+                    <option value="surat">Surat</option>
+                    <option value="vadodara">Vadodara</option>
+                    <option value="ahmedabad">Ahmedabad</option>
+                </select>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Gender -->
+            <fieldset>
+                <legend>Gender</legend>
+
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+
+                <br>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <br>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label>
+
+            </fieldset>
+
+            <br>
+
+            <!-- About Yourself -->
+            <fieldset>
+                <legend>About Yourself</legend>
+
+                <label for="about-yourself">Tell us about yourself:</label>
+
+                <br>
+
+                <textarea
+                    id="about-yourself"
+                    name="about-yourself"
+                    rows="5"
+                    cols="40"
+                    placeholder="Write something about yourself..."
+                    maxlength="300"
+                    required
+                ></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Terms and Conditions -->
+            <input
+                type="checkbox"
+                id="agreements"
+                name="agreements"
+                value="accepted"
+                required
+            >
+
+            <label for="agreements">
+                I agree to the terms and conditions.
+            </label>
+
+            <br><br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Registration Form Practice</p>
+    </footer>
+
+</body>
+</html>
